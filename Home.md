@@ -4,6 +4,15 @@ Welcome to Team 9's **Shards of the Grid** wiki!
 TBA
 
 ## Meeting Minutes
+[Link](Meeting-Minutes.md)
+
+
+Use template for adding meeting minutes.
+```
+# date
+## [Team member list]
+Summary of meeting here.
+```
 
 ## Summaries
 - Sprint 1
