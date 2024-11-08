@@ -28,3 +28,5 @@
 2. Quickly go through first few class lectures
 3. Brainstorm and get a rough sketch of the app features
 4. Prepare a rough sketch of the frontend and the backend
+5. Invite Joslin for first meeting with team as a customer
+6. Decided that Avinash will be Product Owner and Jack will be Scrum Master for Sprint 1 and roles will be exchanged among them in Sprint 2
