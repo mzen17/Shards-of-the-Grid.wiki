@@ -4,7 +4,7 @@ Welcome to Team 9's **Shards of the Grid** wiki!
 TBA
 
 ## Meeting Minutes
-[Link](Meeting-Minutes.md)
+Sidebar.
 
 
 Use template for adding meeting minutes.
