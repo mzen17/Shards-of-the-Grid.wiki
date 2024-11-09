@@ -1,6 +1,6 @@
 Welcome to Team 9's **Shards of the Grid** wiki!
 
-## Project
+## Project Summary
 Shards of the Grid is a web-based, grid adventure MORPG (Massively Online Role-Playing Game) built with SaaS principles. Players create unique accounts, log in, and embark on an exploration of a mysterious, multi-server grid world, encountering AI-generated content at every step. 
 
 In this world, players can participate in quests, earn and spend an in-game currency called Shards, and collaborate in shared instances of the game. Each grid square offers distinct lore, items, and interactions, fostering a shared but personalized gameplay experience.
