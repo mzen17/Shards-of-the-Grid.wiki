@@ -30,3 +30,38 @@
 4. Prepare a rough sketch of the frontend and the backend
 5. Invite Joslin for first meeting with team as a customer
 6. Decided that Avinash will be Product Owner and Jack will be Scrum Master for Sprint 1 and roles will be exchanged among them in Sprint 2
+
+# 2024-11-08 Virtual Meeting on Microsoft Teams
+
+### Attended by Avinash, Jack, Madhukar, Mike, and Sabbir
+
+**Agenda:**
+1. Project component breakdown and user story assignment
+2. Setup of GitHub issues and labels
+3. Discussion of advanced features and UI design tools
+
+**Action Items:**
+1. **Project Breakdown and User Story Assignments:**
+   - Part 1: **Login and Signup** - Assigned to Madhukar, Sabbir, Avi
+   - Part 2: **Profile, Leaderboard, and Communication** - Assigned to Jack
+   - Part 3: **Game Room and Game Grid** - Assigned to Jack
+   - Part 4: **Multiplayer Chat** - Assigned to the entire team
+   - Part 5: **Controller** - Assigned to Avi
+   - Part 6: **Views** - Assigned to Sabbir
+   - Part 7: **Model** - Assigned to Mike
+   - Part 8: **Customer Communication** (Figma, documentation, milestone reporting) - Assigned to Mike
+   - Part 9: **Marketplace - Buy/Sell** - Assigned to Madhukar
+
+2. **GitHub Setup for User Stories:**
+   - Use GitHub issues to document user stories with labels for type (e.g., frontend, backend, database, customer) and priority (low, medium, high).
+   - Jack to set up labels and priorities in GitHub and ensure user stories are organized.
+
+3. **Advanced Features and UI Design:**
+   - Potential advanced features discussed: multiplayer chat, automated emails for event notifications, and a marketplace for buying/selling.
+   - Mike to handle Figma designs, with input from the team for UI mockups.
+
+4. **Project Summary:** 
+   - Madhukar and Mike will complete the project summary and post it in Teams by end of day.
+
+5. **Next Meeting with Jocelyn (2024-11-11):**
+   - Prepare finalized user stories, feature list, and mockup screens for presentation.
