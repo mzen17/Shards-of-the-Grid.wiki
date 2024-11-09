@@ -1,20 +1,13 @@
 Welcome to Team 9's **Shards of the Grid** wiki!
 
-## Project Summary
-TBA
+## Project
+Shards of the Grid is a web-based, grid adventure MORPG (Massively Online Role-Playing Game) built with SaaS principles. Players create unique accounts, log in, and embark on an exploration of a mysterious, multi-server grid world, encountering AI-generated content at every step. 
 
-## Meeting Minutes
-Sidebar.
+In this world, players can participate in quests, earn and spend an in-game currency called Shards, and collaborate in shared instances of the game. Each grid square offers distinct lore, items, and interactions, fostering a shared but personalized gameplay experience.
 
+The project emphasizes backend infrastructure and scalable SaaS design, focusing on user account management, currency systems, and a mock payment interface. Players can "purchase" Shards through a simulated payment system that converts various currencies in real-time, demonstrating a practical integration of currency handling without real transactions.
 
-Use template for adding meeting minutes.
-```
-# date
-## [Team member list]
-Summary of meeting here.
-```
+Shards of the Grid also provides flexibility for future expansion, with features like multiplayer chat, server management, in-game shops, and questlines. Built using Ruby on Rails, the game showcases MVC architecture, database interactions, and real-time functionality, designed to deliver an engaging and scalable gaming experience.
 
-## Summaries
-- Sprint 1
-- Sprint 2
-- Sprint 3
+## Meetings
+Meetings are hosted MWF 6:30-7:00PM. Details can be found on the meetings page.
