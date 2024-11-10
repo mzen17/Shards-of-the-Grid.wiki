@@ -63,5 +63,5 @@
 4. **Project Summary:** 
    - Madhukar and Mike will complete the project summary and post it in Teams by end of day.
 
-5. **Next Meeting with Jocelyn (2024-11-11):**
+5. **Next Meeting with Joslin (2024-11-11):**
    - Prepare finalized user stories, feature list, and mockup screens for presentation.
