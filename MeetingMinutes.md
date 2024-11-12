@@ -65,3 +65,22 @@
 
 5. **Next Meeting with Joslin (2024-11-11):**
    - Prepare finalized user stories, feature list, and mockup screens for presentation.
+
+
+# 2024-11-11 Virtual Meeting on Microsoft Teams
+
+### Attended by Avinash, Jack, Madhukar, Mike, and Sabbir
+
+**Agenda:**
+1. Discuss customer meeting
+2. Discuss Minimum Viable Product for sprint one
+3. Draw database/model interactions out
+3. User stories - issues? Start assigning work
+
+**Action Items:**
+1. Creation of Database schema - Jack
+2. Creation of Login/Sign up Page - Madhukar
+3. Creation of Profile Page - Sabbir
+4. Assemble necessary files and directories and push to git - Avinash
+
+Next meeting - Wednesday, 11/13, 6:30 PM
