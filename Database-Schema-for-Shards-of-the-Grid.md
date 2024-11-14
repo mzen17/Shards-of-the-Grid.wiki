@@ -29,14 +29,17 @@ Welcome to the database schema documentation for **Shards of the Grid**, an imme
 
 ### Schema
 
-| Column              | Type       | Constraints                             |
-|---------------------|------------|-----------------------------------------|
-| `id`                | `integer`  | Primary key                             |
-| `username`          | `string`   | `null: false`, `unique: true`           |
-| `email`             | `string`   | `null: false`, `unique: true`           |
-| `encrypted_password`| `string`   | `null: false` (used by Devise)          |
-| `created_at`        | `datetime` |                                         |
-| `updated_at`        | `datetime` |                                         |
+| Column                  | Type       | Constraints                             |
+|-------------------------|------------|-----------------------------------------|
+| `id`                    | `integer`  | Primary key                             |
+| `username`              | `string`   | `null: false`, `unique: true`           |
+| `email`                 | `string`   | `null: false`, `unique: true`           |
+| `encrypted_password`    | `string`   | `null: false` (managed by Devise)       |
+| `reset_password_token`  | `string`   | `unique: true` (managed by Devise)      |
+| `reset_password_sent_at`| `datetime` | (managed by Devise)                     |
+| `remember_created_at`   | `datetime` | (managed by Devise)                     |
+| `created_at`            | `datetime` |                                         |
+| `updated_at`            | `datetime` |                                         |
 
 ### Associations
 
@@ -53,8 +56,13 @@ Welcome to the database schema documentation for **Shards of the Grid**, an imme
 
 ### Notes
 
-- Authentication is handled by Devise or OmniAuth.
-- The `users` table is designed for compatibility and robustness.
+- **Authentication:**
+  - User authentication is managed by Devise, ensuring secure login and session handling.
+- **Validations:**
+  - `username`: Must be present and unique.
+  - `email`: Must be present and unique.
+- **Security:**
+  - Passwords are securely hashed using bcrypt through Devise.
 
 ---
 
