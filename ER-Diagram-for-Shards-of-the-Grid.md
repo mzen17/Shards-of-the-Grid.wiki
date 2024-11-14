@@ -30,7 +30,7 @@ erDiagram
 **Notes**
 
 * **USERS** is the central entity associated with multiple tables.
-* Relationships are labeled to indicate the nature of the association (e.g., `has_many`, `belongs_to`).
+* Relationships are labeled to indicate the nature of the association (e.g., has_many, belongs_to).
 * Use this diagram to understand how different models interact within the application.
 
 
