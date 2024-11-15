@@ -49,4 +49,4 @@ Do:
 Do not:
 - Merge your own pull request if not product owner
 - Ignore templates & fail to provide testing instructions
-- Change an unreasonable amount of the codebase in a single commit
+- Change an unreasonable amount of the codebase in a single commit (without a compelling reason)
