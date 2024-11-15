@@ -499,7 +499,7 @@
 
 ---
 
-## Notes and Next Steps
+## Notes
 
 - **Treasures and Grid Cells:**
   - Treasures can be hidden on grid cells and unlocked based on criteria.
