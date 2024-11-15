@@ -1,7 +1,6 @@
 Welcome to Team 9's **Shards of the Grid** wiki!
 
-![DALL·E 2024-11-15 16 07 52 - A vibrant welcome image for the GitHub wiki page of a game project titled Shards of the Grid  The image features a mysterious grid-based world with ](https://github.com/user-attachments/assets/3bab9b0f-6cc3-43eb-b5f8-06a1c82ffdff)
-
+![DALL·E 2024-11-15 16 07 52 - A vibrant welcome image for the GitHub wiki page of a game project titled Shards of the Grid  The image features a mysterious grid-based world with -2](https://github.com/user-attachments/assets/bc2a0bb9-9ccd-4019-8ff9-3891e84f0cd6)
 
 ## Project Summary
 Shards of the Grid is a web-based, grid adventure MORPG (Massively Online Role-Playing Game) built with SaaS principles. Players create unique accounts, log in, and embark on an exploration of a mysterious, multi-server grid world, encountering AI-generated content at every step. 
