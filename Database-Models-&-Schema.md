@@ -1,7 +1,3 @@
-Welcome to the database schema documentation for **Shards of the Grid**, an immersive multiplayer online role-playing game built with Ruby on Rails. This page details all the models, their schemas, associations, and notes to help developers understand and work with the game's backend.
-
----
-
 ## Table of Contents
 
 - [User Model](#user-model)
