@@ -2,5 +2,6 @@
 - Documentation
      - [Developer Docs (general)](Developer-Documentation)
      - [Database Docs](Database-Models-&-Schema)
+     - [Mockups/Flow Charts](Mockups)
      - [Entity-Relation](Entity‐Relation-Diagram)
 - [Meetings](MeetingMinutes)
