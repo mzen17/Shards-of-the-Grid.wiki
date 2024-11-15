@@ -5,6 +5,12 @@ Product Owner: @avinashreddymudireddy
 
 Scrum Master: @jackosse17
 
+Dev: @sabbir-ahmed12
+
+Dev: @mmreddy743
+
+Dev: @mzen17
+
 ## How to contribute
 Create an issue or add code.
 
