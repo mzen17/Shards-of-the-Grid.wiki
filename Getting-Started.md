@@ -1,1 +1,18 @@
 This is the guide on how to get your first build up and running.
+
+|Environment|Version|
+|-----------|---------|
+|Ruby|3.3.0|
+|PostgreSQL client library|Any|
+
+## Basic Start
+Install all required gems with `bundle install`.
+
+Then, run `bundle exec rake db:migrate` to set up the database, followed by `bundle exec rails server -p 3000 -b 0.0.0.0` to run the server.
+
+![image](https://github.com/user-attachments/assets/fcfb7641-35d7-4a12-98b9-3b100ea22a23)
+
+
+## Common Errors
+### DB operations error: Need a master.key in config
+This is caused by database. Please check Teams for the key and paste it into the file.
