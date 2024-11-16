@@ -1,5 +1,4 @@
-![image](https://github.com/user-attachments/assets/2dc6ce39-4bd3-4755-b792-796b92eae372)
-- [Shards of grid](Home)
+[![image](https://github.com/user-attachments/assets/2dc6ce39-4bd3-4755-b792-796b92eae372)](Home)
 - Documentation
      - [Developer Docs (general)](Developer-Documentation)
      - [Database Docs](Database-Models-&-Schema)
