@@ -25,4 +25,5 @@ Ensure the app passes the tests before developing.
 This is caused by database. Please check Teams for the key and paste it into the file.
 
 ### env: ruby\r: No such file or directory
-Update the binaries.
+This is caused by some problems in the app/bins. Run `bundle exec rails app:update:bin` to update the binaries.
+
