@@ -6,7 +6,7 @@
      - [Mockups/Flow Charts](Mockups)
      - [Entity-Relation](Entity‐Relation-Diagram)
 - Sprints & Progress
-     - [Sprint 1 Summary](https://github.com/uiowahjmjohnsonselt2024/projectdirectory-selt_2024_team_009/wiki/SPRINT1%E2%80%90Summary)
+     - [Sprint 1](https://github.com/uiowahjmjohnsonselt2024/projectdirectory-selt_2024_team_009/wiki/SPRINT1%E2%80%90Summary)
      - [Sprint 2](SPRINT2Summary)
      - [Sprint 3](SPRINT3Summary)
 - [Meetings](MeetingMinutes)
