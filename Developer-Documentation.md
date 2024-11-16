@@ -32,6 +32,7 @@ Do:
 - Create a branch with a **meaningful** title (such as "web-highlight-feature")
 - Write elegant, optimized code that maintains high readability
 - Solves a specific issue and nothing else (create another branch to solve that something else)
+- Include/update tests with all contributed code. If a feature, test if it works. If a bug, test if it been resolved properly.
 
 Do not:
 - Create a branch with a meaningless title such as "asf"
