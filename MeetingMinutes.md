@@ -92,10 +92,10 @@ Next meeting - Wednesday, 11/13, 6:30 PM
 Avinash had a scheduling conflict
 
 **Agenda:**
-1.check on work done since Monday
-2.Any issues so far?
-3.Any collaboration needed for current work
-4.Anything we need to add for sprint one
+1. Check on work done since Monday
+2. Any issues so far?
+3. Any collaboration needed for current work
+4. Anything we need to add for sprint one
 
 **Action Items:**
 Continue to do assigned work, finished by Friday, 11/15
