@@ -6,7 +6,7 @@
      - [Mockups/Flow Charts](Mockups)
      - [Entity-Relation](Entity‐Relation-Diagram)
 - Sprints & Progress
-     - [Sprint 1](Sprint-1)
-     - [Sprint 2](Sprint-2)
-     - [Sprint 3](Sprint-3)
+     - [Sprint 1](SPRINT1Summary)
+     - [Sprint 2](SPRINT2Summary)
+     - [Sprint 3](SPRINT3Summary)
 - [Meetings](MeetingMinutes)
