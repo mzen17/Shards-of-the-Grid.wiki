@@ -12,7 +12,7 @@ Dev: @mmreddy743
 Dev: @mzen17
 
 ## How to contribute
-Create an issue or add code.
+Please read [getting started](Getting-Started)
 
 ### Creating issues
 Contribute by creating issues. This is helpful for finding bugs, missing features, etc.
