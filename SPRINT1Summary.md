@@ -24,7 +24,7 @@ Mike - creating git wikis, designing UI/flowcharts
 
 Having our sprint laid out like this helped us get a jump start on working and contributed greatly to the amount of work we were able to get done in such a short amount of time
 
-## Sprint 1 conclusion
+## Conclusion
 
 At the end of Sprint One, we were able to achieve the minimum viable product that we decided on during sprint planning. Although there were one or two features that were still left in the backlog, they were superfluous to our product we needed, and they will be finished up quickly in the next sprint. With all 26 of our original 26 tickets assigned having been closed or currently in review, we performed very well and have set ourselves up for the next sprint nicely.
 
