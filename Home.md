@@ -11,7 +11,7 @@ The project emphasizes backend infrastructure and scalable SaaS design, focusing
 
 Shards of the Grid also provides flexibility for future expansion, with features like multiplayer chat, server management, in-game shops, and questlines. Built using Ruby on Rails, the game showcases MVC architecture, database interactions, and real-time functionality, designed to deliver an engaging and scalable gaming experience.
 
-## [Meetings](MeetingMinutes)
+## [Dev Meetings](MeetingMinutes)
 | Monday       | Tuesday | Wednesday     | Thursday | Friday       |
 |--------------|---------|---------------|----------|--------------|
 | `6:30-7:00`  |      | `6:30-7:00`   |     | `6:30-7:00`  |
