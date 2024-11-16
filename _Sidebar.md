@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/7d061271-9ef9-42e1-9ce4-e977662f0dba)
+![image](https://github.com/user-attachments/assets/2dc6ce39-4bd3-4755-b792-796b92eae372)
 - [Shards of grid](Home)
 - Documentation
      - [Developer Docs (general)](Developer-Documentation)
