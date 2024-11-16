@@ -6,7 +6,7 @@ This is the guide on how to get your first build up and running.
 |PostgreSQL client library|Any|
 |OS|Windows, MacOS, Linux|
 
-Due to the simplicity of the environment, we do not maintain a docker image. If needed, contact team if a docker image is required.
+Due to the simplicity of the app, we do not maintain a docker image. If needed, contact team if a docker image is required.
 
 ## Basic Start
 Install all required gems with `bundle install`.
