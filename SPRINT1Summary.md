@@ -30,6 +30,9 @@ At the end of Sprint One, we were able to achieve the minimum viable product tha
 
 ## Deliverables and Progress
 - [Website](https://shards-of-the-grid-team-09-ad424e75e121.herokuapp.com/)
-- Flowcharts, database/UI diagrams, documentation, etc can be found under Development tab in sidebar. Due to the amount of work done in this area, we decided to leave them as pages to avoid cluttering of this page.
+- [Flowcharts/UI](Mockups)
+- [Database](Database-Models-&-Schema)
+- [ER diagrams](Entity‐Relation-Diagram)
+- [Dev documentation](Developer-Documentation)
 - Code coverage reports in IP.
 
