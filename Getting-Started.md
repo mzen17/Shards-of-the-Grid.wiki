@@ -15,7 +15,14 @@ Then, run `bundle exec rake db:migrate` to set up the database, followed by `bun
 
 ![image](https://github.com/user-attachments/assets/fcfb7641-35d7-4a12-98b9-3b100ea22a23)
 
+After running the app try to run the tests.
+`bundle exec cucumber`
+
+Ensure the app passes the tests before developing.
 
 ## Common Errors
 ### DB operations error: Need a master.key in config
 This is caused by database. Please check Teams for the key and paste it into the file.
+
+### env: ruby\r: No such file or directory
+Update the binaries.
