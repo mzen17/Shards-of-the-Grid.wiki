@@ -1,5 +1,6 @@
-# Meeting Schedule:
-* Monday, Wednesday and Friday: 6:30pm - 7:00pm
+# Meetings
+- Typically virtually over Microsoft Teams, unless specified otherwise.
+- Weekly, Monday, Wednesday and Friday 6:30pm - 7:00pm
 
 # 2024-11-06 Virtual Meeting on Microsoft Teams
 
