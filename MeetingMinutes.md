@@ -101,3 +101,20 @@ Avinash had a scheduling conflict
 Continue to do assigned work, finished by Friday, 11/15
 
 Next meeting - Friday, 11/15, 6:30 PM
+
+
+# 2024-11-15 Virtual Meeting on Microsoft Teams
+
+### Attended by Jack, Madhukar, Mike, Avinash and Sabbir
+
+Agenda:
+1.Discuss work done and anything left to do for sprint one
+2.Review any issues we've had so far in the project
+3. Determine minimum viable product for next sprint
+
+***Action Items:***
+1.Finish any work leftover in sign-in/profile pages
+2.Fill out features and spec files before sprint 2 starts
+3.Update front end libraries
+
+Next meeting: Monday, 11/18, 6:30 - 7:00 PM
