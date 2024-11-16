@@ -12,13 +12,13 @@ Originally, we were not going to create the full database schema at the beginnin
 
 During Sprint 1, we designated main areas of work to each person. This allowed us to work efficiently without worrying about duplicating work as well as giving us an idea of what person we needed to collaborate with for each feature. These assignments are listed below:
 
-Avinash - creating skeleton of project and helping where needed, also product owner
+Avinash - creating skeleton of projectc, reating database schema and connections, also and helping where needed, also product owner
 
 Madhukar - creating sign in view
 
 Sabbir - creating profile view
 
-Jack - creating database schema and connections, also scrum master
+Jack -  scrum master
 
 Mike - creating git wikis, designing UI/flowcharts
 
