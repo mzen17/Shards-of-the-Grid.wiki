@@ -129,10 +129,15 @@ Agenda:
 2.discuss extra tickets needed for this sprint
     - not necessary
 3.split up work for sprint 2
+
     - Avinash - grids/content
+
     - Madhukar - store, items, marketplace
+
     - Sabbir - leaderboards, score
+
     - Jack - wallet and Inventory
+
     - Mike - Transactions
 
 ***Action Items***
