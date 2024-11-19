@@ -124,6 +124,7 @@ Next meeting: Monday, 11/18, 6:30 - 7:00 PM
 ### Attended by Jack, Madhukar, Avinash and Sabbir
 
 Agenda:
+
 1.Updates on weekend work
 
     - need to create pull requests for work done
