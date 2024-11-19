@@ -118,3 +118,26 @@ Agenda:
 3.Update front end libraries
 
 Next meeting: Monday, 11/18, 6:30 - 7:00 PM
+
+@ 2024-11-18
+
+### Attended by Jack, Madhukar, Avinash and Sabbir
+
+Agenda:
+1.Updates on weekend work
+    - need to create pull requests for work done
+2.discuss extra tickets needed for this sprint
+    - not necessary
+3.split up work for sprint 2
+    - Avinash - grids/content
+    - Madhukar - store, items, marketplace
+    - Sabbir - leaderboards, score
+    - Jack - wallet and Inventory
+    - Mike - Transactions
+
+***Action Items***
+1. Add user stories for work assigned
+2. Finish any work leftover from previous sprint
+3. Start working on individual tickets
+
+Next meeting is Thursday 11/21 at 7 pm due to ML exam on Wednesday
