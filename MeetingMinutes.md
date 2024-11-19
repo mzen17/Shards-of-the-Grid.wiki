@@ -125,9 +125,13 @@ Next meeting: Monday, 11/18, 6:30 - 7:00 PM
 
 Agenda:
 1.Updates on weekend work
+
     - need to create pull requests for work done
+
 2.discuss extra tickets needed for this sprint
+
     - not necessary
+
 3.split up work for sprint 2
 
     - Avinash - grids/content
@@ -142,7 +146,9 @@ Agenda:
 
 ***Action Items***
 1. Add user stories for work assigned
+
 2. Finish any work leftover from previous sprint
+
 3. Start working on individual tickets
 
 Next meeting is Thursday 11/21 at 7 pm due to ML exam on Wednesday
