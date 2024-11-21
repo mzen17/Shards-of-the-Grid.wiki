@@ -5,6 +5,9 @@ Play the [game](https://shards-of-the-grid-team-09-ad424e75e121.herokuapp.com/)!
 ## Project Summary
 Shards of the Grid is a web-based, grid adventure MORPG (Massively Online Role-Playing Game) built with SaaS principles. Players create unique accounts, log in, and embark on an exploration of a mysterious, multi-server grid world, encountering AI-generated content at every step. 
 
+![image](https://github.com/user-attachments/assets/9f646b84-56ce-4d7a-8b1f-85e34feab6fd)
+
+
 In this world, players can participate in quests, earn and spend an in-game currency called Shards, and collaborate in shared instances of the game. Each grid square offers distinct lore, items, and interactions, fostering a shared but personalized gameplay experience.
 
 The project emphasizes backend infrastructure and scalable SaaS design, focusing on user account management, currency systems, and a mock payment interface. Players can "purchase" Shards through a simulated payment system that converts various currencies in real-time, demonstrating a practical integration of currency handling without real transactions.
