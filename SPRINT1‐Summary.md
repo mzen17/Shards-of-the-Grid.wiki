@@ -36,3 +36,8 @@ At the end of Sprint One, we were able to achieve the minimum viable product tha
 - [Dev documentation](Developer-Documentation)
 - Code coverage reports in IP.
 
+## Feedback & Results
+Satisfactory
+
+Things to improve on:
+- Proper Pull Request Review - Try to make a comment on everyone's Pull requests!
