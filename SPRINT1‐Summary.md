@@ -37,7 +37,7 @@ At the end of Sprint One, we were able to achieve the minimum viable product tha
 - Code coverage reports in IP.
 
 ## Feedback & Results
-Satisfactory
+Satisfactory: 4-5 (Mostly 5)
 
 Things to improve on:
 - Proper Pull Request Review - Try to make a comment on everyone's Pull requests!
