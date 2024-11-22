@@ -24,19 +24,17 @@ Regular Stakeholder Updates: Establish a clear communication plan to regularly u
 Data-Driven Decision Making: Use the "Real-time Player Behavior Analytics Dashboard" (even in its deferred state) to track key metrics and make data-driven decisions throughout the development cycle. This will help justify decisions and demonstrate progress to stakeholders.
 
 4.Weighted Scoring Matrix - a look at our features and how important they are to stakeholders
-<html>
-<body>
-<!--StartFragment-->
-  | Weighted Score
--- | --
-7.0000
-6.8889
-5.7778
-5.1111
-5.1111
-4.8889
-4.2222
 
-<!--EndFragment-->
-</body>
-</html>
+Dynamic Economy - 7.00
+
+Web Interactive Interface - 6.889
+
+Procedural Content Generation Tool - 5.778
+
+Scalable Cloud Infrastructure - 5.11
+
+Modular Integration API - 5.11
+
+Real-time Player Behavior Analytics Dashboard - 4.88
+
+Automated Content Update System - 4.22
