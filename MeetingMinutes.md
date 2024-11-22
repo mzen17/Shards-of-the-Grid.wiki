@@ -153,3 +153,37 @@ Agenda:
 3. Start working on individual tickets
 
 Next meeting is Thursday 11/21 at 7 pm due to ML exam on Wednesday
+
+
+
+# 2024-11-21 Virtual Meeting on Microsoft Teams
+
+### Attended by Jack, Madhukar, Avinash and Sabbir
+
+Agenda:
+
+1.Updates on current sprint
+
+    - what items are needed for game? Mostly medieval themed, but could change based on gameplay flow
+
+    - leaderboard class vs leaderboard_entries class differences? Leaderboard entries is a collection of all leaderboards
+
+    -transactions, where does id come from? need to seed db with items we will use in game first, the id will come from those items already in the database
+
+
+2.gameplay flow/what kind of gameplay do we want
+
+    - a fence system with player turns and the player with the longest fence will win
+
+    - explore to find items that eliminate other players from the game, last one standing wins
+
+    - catan like game with some differences to incorporate shards and purchasable items
+
+
+***Action Items***
+1. continue on sprint 2 work
+
+2. think of gameplay/flow to be discussed at next meeting
+
+
+Next meeting is Friday 11/22 at 6:30 pm 
