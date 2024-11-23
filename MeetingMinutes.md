@@ -187,3 +187,17 @@ Agenda:
 
 
 Next meeting is Friday 11/22 at 6:30 pm 
+
+##11/22 Meeting##
+
+##Agenda##
+
+1. Discuss gameplay/flow ideas mentioned yesterday - decided we would move forward with Avinash's idea and revisit at a later time if it was too complicated or needed tweaking
+
+2. Discuss meeting times for fall break - poll is currently out
+
+Action items: 
+
+continue to work on tickets for sprint two
+
+Next meeting Monday, 11/25 time tbd
