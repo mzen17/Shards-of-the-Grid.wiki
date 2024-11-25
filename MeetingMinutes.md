@@ -188,9 +188,9 @@ Agenda:
 
 Next meeting is Friday 11/22 at 6:30 pm 
 
-##11/22 Meeting##
+## 11/22 Meeting
 
-##Agenda##
+## Agenda
 
 1. Discuss gameplay/flow ideas mentioned yesterday - decided we would move forward with Avinash's idea and revisit at a later time if it was too complicated or needed tweaking
 
