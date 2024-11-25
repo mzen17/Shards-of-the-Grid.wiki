@@ -188,7 +188,7 @@ Agenda:
 
 Next meeting is Friday 11/22 at 6:30 pm 
 
-## 11/22 Meeting
+# 2024-11-22 Virtual Meeting on Microsoft Teams
 
 ## Agenda
 
