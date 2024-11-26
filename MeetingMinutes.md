@@ -189,7 +189,7 @@ Agenda:
 Next meeting is Friday 11/22 at 6:30 pm 
 
 # 2024-11-22 Virtual Meeting on Microsoft Teams
-
+Attended by Jack, Avinash, Madhukar, Sabbir, and Mike
 ## Agenda
 
 1. Discuss gameplay/flow ideas mentioned yesterday - decided we would move forward with Avinash's idea and revisit at a later time if it was too complicated or needed tweaking
@@ -201,3 +201,19 @@ Action items:
 continue to work on tickets for sprint two
 
 Next meeting Monday, 11/25 time tbd
+
+# 2024-11-25 Virtual Meeting on Microsoft Teams
+Attended by Jack, Avinash, Madhukar, and Sabbir
+
+## Agenda
+
+1. Regular scrum, updates and blockers - things are going good so far, Madhukar and Jack will meet to discuss inventory and item program linking. 
+
+2. Reviewed database updates and fixed issues with seeding and migration
+
+
+Action items: 
+
+continue to work on tickets for sprint two
+
+Next meeting Wednesday, 11/27, 2:15 pm
