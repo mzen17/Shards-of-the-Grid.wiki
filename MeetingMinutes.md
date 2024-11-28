@@ -217,3 +217,16 @@ Action items:
 continue to work on tickets for sprint two
 
 Next meeting Wednesday, 11/27, 2:15 pm
+
+# 2024-11-27 Virtual Meeting on Microsoft Teams
+Attended by Jack, Avinash, Madhukar, and Mike
+
+## Agenda
+
+1. Regular scrum, updates and blockers - things are going good so far, Mike and Jack will meet to discuss wallet and transaction program linking. 
+
+Action items: 
+
+continue to work on tickets for sprint two
+
+Next meeting Friday, 11/29, 2:15 pm
