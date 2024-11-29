@@ -1,6 +1,6 @@
 ## Introduction
 
-For Sprint Two, we wanted to make a concerted effort to finish most of the functionality possible. To be more specific, we wanted to make sure all of the basic functionality was completed and ready to go so Sprint Three could be the cleanup work, fixing bugs and making things look pretty. This initially seemed to be a massively impossible task when taking into consideration our groups other school commitments, however seven days of fall break made this effort possible. Through consistent and helpful group meetings as well as personal work, we managed to achieve our goal of a mostly functional game this Sprint.
+For Sprint Two, we wanted to make a concerted effort to finish most of the functionality possible. To be more specific, we wanted to make sure all of the basic functionality was completed and ready to go so Sprint Three could be the cleanup work, fixing bugs and making things look pretty. This initially seemed to be a massively impossible task when taking into consideration our groups other school commitments, however seven days of fall break made this effort possible. Through consistent and helpful group meetings as well as personal work, we managed to achieve our goal of a mostly functional game this sprint.
 
 ## Minimum Viable Product
 
@@ -18,7 +18,7 @@ Sabbir - creating leaderboard and score functionality, also filling out miscella
 
 Jack - creating inventory and wallet features, also scrum master
 
-Mike - creating transaction functionality
+Mike - creating transaction functionality & CI
 
 Because of the intertwining of functionality in the features different people were producing, we had to make sure that everyone was on the same page in order to avoid dangerous mistakes in understanding that could take a lot of time to fix and undo.
 
@@ -29,10 +29,8 @@ At the end of Sprint Two, we were able to achieve the minimum viable product tha
 ## Deliverables and Progress
 - [Website](https://shards-of-the-grid-team-09-ad424e75e121.herokuapp.com/)
 - [Dev documentation](Developer-Documentation)
-- Code coverage reports in IP.
+- [Cucumber Test Artifacts](https://github.com/uiowahjmjohnsonselt2024/projectdirectory-selt_2024_team_009/actions).
+- RSpec code coverage reports in IP.
 
 ## Feedback & Results
-Satisfactory results.
-
-Things to improve on:
-- Avoiding Crunch time at the end of Sprint
+Awaiting grading.
