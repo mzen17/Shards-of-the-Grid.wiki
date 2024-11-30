@@ -3,6 +3,7 @@
 - Documentation
      - [Developer Docs (general)](Developer-Documentation)
      - [Getting Started](Getting-Started)
+     - https://github.com/uiowahjmjohnsonselt2024/projectdirectory-selt_2024_team_009/wiki/Game-Guide
      - [Database Docs](Database-Models-&-Schema)
      - [Mockups/Flow Charts](Mockups)
      - [Entity-Relation](Entity‐Relation-Diagram)
