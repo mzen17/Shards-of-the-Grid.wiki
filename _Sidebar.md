@@ -7,6 +7,7 @@
      - [Database Docs](Database-Models-&-Schema)
      - [Mockups/Flow Charts](Mockups)
      - [Entity-Relation](Entity‐Relation-Diagram)
+     - [Value Proposition](Creating-Value)
 - Sprints & Progress
      - [Sprint 1](https://github.com/uiowahjmjohnsonselt2024/projectdirectory-selt_2024_team_009/wiki/SPRINT1%E2%80%90Summary)
      - [Sprint 2](SPRINT2Summary)
