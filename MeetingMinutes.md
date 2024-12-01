@@ -230,3 +230,17 @@ Action items:
 continue to work on tickets for sprint two
 
 Next meeting Friday, 11/29, 2:15 pm
+
+# 2024-11-30 Virtual Meeting on Microsoft Teams
+Attended by Avinash, Madhu, and Sabbir
+
+## Agenda
+
+1. Discussion on the new game logic:  
+   - Avinash explained the game dynamics, detailing how the logic works, what has already been implemented, and what remains to be developed.  
+
+Action items: 
+
+- Continue working on the remaining game logic implementation
+
+Next meeting Sunday, 12/01, 6:30 pm
