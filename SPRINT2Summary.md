@@ -29,6 +29,7 @@ At the end of Sprint Two, we were able to achieve the minimum viable product tha
 ## Deliverables and Progress
 - [Website](https://shards-of-the-grid-team-09-ad424e75e121.herokuapp.com/)
 - [Dev documentation](Developer-Documentation)
+- [Game Guide](Game-Guide)
 - [Cucumber Test Artifacts](https://github.com/uiowahjmjohnsonselt2024/projectdirectory-selt_2024_team_009/actions).
 - RSpec code coverage reports in IP.
 
