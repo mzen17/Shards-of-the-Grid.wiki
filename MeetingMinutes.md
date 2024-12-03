@@ -244,3 +244,20 @@ Action items:
 - Continue working on the remaining game logic implementation
 
 Next meeting Sunday, 12/01, 6:30 pm
+
+
+# 2024-12-02 Virtual Meeting on Microsoft Teams
+Attended by Avinash, Madhu, and Jack
+
+## Agenda
+
+1. Discussion on the new game logic:  
+   - Avinash explained the game implementation further
+
+   - Reviewed Pull Requests and current tickets that need to be closed
+
+Action items: 
+
+- Merge code that needs to go out to main, meeting tomorrow to discuss further, continue to work on tickets still open
+
+Next meeting Tuesday, 12/03, 6:00 pm
