@@ -9,7 +9,7 @@
      - [Entity-Relation](Entity‐Relation-Diagram)
      - [Value Proposition](Creating-Value)
 - Sprints & Progress
-     - [Sprint 1](SRINT1-Summary)
+     - [Sprint 1](SPRINT1-Summary)
      - [Sprint 2](SPRINT2Summary)
      - [Sprint 3](SPRINT3Summary)
 - [Meetings](MeetingMinutes)
