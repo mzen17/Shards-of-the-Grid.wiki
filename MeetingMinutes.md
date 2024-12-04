@@ -261,3 +261,16 @@ Action items:
 - Merge code that needs to go out to main, meeting tomorrow to discuss further, continue to work on tickets still open
 
 Next meeting Tuesday, 12/03, 6:00 pm
+
+# 2024-12-03 Virtual Meeting on Microsoft Teams
+Attended by Jack and Mike
+
+## Agenda
+
+1. Solved issues in Rspec tests and database migrations for transaction methods
+
+Action items: 
+
+- Continue working on tickets that can be closed, everyone needs to attend next meeting
+
+Next meeting Wednesday, 12/04, 6:30 pm
