@@ -34,4 +34,6 @@ At the end of Sprint Two, we were able to achieve the minimum viable product tha
 - RSpec code coverage reports in IP.
 
 ## Feedback & Results
-Awaiting grading.
+All max points. A few things were noted, however:
+- Host a customer meeting to evaluate game
+- Have similar commits/loc changes
