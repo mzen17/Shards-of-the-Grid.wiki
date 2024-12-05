@@ -274,3 +274,16 @@ Action items:
 - Continue working on tickets that can be closed, everyone needs to attend next meeting
 
 Next meeting Wednesday, 12/04, 6:30 pm
+
+# 2024-12-04 Virtual Meeting on Microsoft Teams
+Attended by Jack, Avinash and Mike
+
+## Agenda
+
+1. reviewed tickets still unassigned and assign them
+
+Action items: 
+
+- work on assigned work, pick up more if available
+
+Next meeting Friday, 12/06, 6:30 pm
