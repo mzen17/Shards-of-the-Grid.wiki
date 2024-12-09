@@ -27,3 +27,6 @@ This is caused by database. Please check Teams for the key and paste it into the
 ### env: ruby\r: No such file or directory
 This is caused by some problems in the app/bins. Run `bundle exec rails app:update:bin` to update the binaries.
 
+### ActionController::InvalidAuthenticityToken in Devise::SessionsController#create
+This is caused by proxies in front of website (such as nginx). Add more https headers to nginx or proxy.
+https://github.com/rails/rails/issues/22965
