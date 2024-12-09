@@ -287,3 +287,20 @@ Action items:
 - work on assigned work, pick up more if available
 
 Next meeting Friday, 12/06, 6:30 pm
+
+# 2024-12-06 Virtual Meeting on Microsoft Teams
+Attended by Jack, Avinash, Madhu, Sabbir and Mike
+
+## Agenda
+
+1. reviewed current work and what still needs to be done
+
+2. reviewed pull request changes and bug fixes that need addressed
+
+3. discussed AI integration and how different models will affect project
+
+Action items: 
+
+- work on assigned work, pick up more if available
+
+Next meeting Monday, 12/09, 6:30 pm
