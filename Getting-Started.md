@@ -30,3 +30,6 @@ This is caused by some problems in the app/bins. Run `bundle exec rails app:upda
 ### ActionController::InvalidAuthenticityToken in Devise::SessionsController#create
 This is caused by proxies in front of website (such as nginx). Add more https headers to nginx or proxy.
 https://github.com/rails/rails/issues/22965
+
+### Purchase/Transaction Error regarding null constraints
+Recreate the database (rails db:drop + db:migrate) or manually delete the constraint (for Postgres, MySQL, MSSQL, etc)
