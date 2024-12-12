@@ -304,3 +304,39 @@ Action items:
 - work on assigned work, pick up more if available
 
 Next meeting Monday, 12/09, 6:30 pm
+
+# 2024-12-09 Virtual Meeting on Microsoft Teams
+Attended by Jack, Avinash, Madhu, Sabbir and Mike
+
+## Agenda
+
+1. reviewed current work and what still needs to be done
+
+2. reviewed need to change actionCable systems
+
+Action items: 
+
+- work on assigned work, pick up more if available
+
+Next meeting Wednesday, 12/11, 6:30 pm
+
+# 2024-12-11 Virtual Meeting on Microsoft Teams
+Attended by Jack, Avinash, Madhu, and Mike
+
+## Agenda
+
+1. reviewed current work and what still needs to be done
+
+2. introduced turbo-system gem to group
+
+3. discussed meeting saturday 
+
+4. discussed presentation and video
+
+Action items: 
+
+- work on assigned work, pick up more if available
+
+- communicate to team members about issues or updates
+
+Next meeting Friday, 12/13, 6:30 pm
