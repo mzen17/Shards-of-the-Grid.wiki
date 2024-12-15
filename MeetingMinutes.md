@@ -340,3 +340,33 @@ Action items:
 - communicate to team members about issues or updates
 
 Next meeting Friday, 12/13, 6:30 pm
+
+# 2024-12-13 Virtual Meeting on Microsoft Teams
+Attended by Jack, Avinash, Sabbir, Madhu, and Mike
+
+## Agenda
+
+1. reviewed current work and what still needs to be done
+
+2. discussed meeting saturday 
+
+
+Action items: 
+
+- work on assigned work, start wrapping work up
+
+Next meeting Saturday, 12/14, 9:00 pm
+
+# 2024-12-14 Virtual Meeting on Microsoft Teams
+Attended by Jack, Avinash, Sabbir, Madhu, and Mike
+
+## Agenda
+
+1. reviewed work that was necessary to finish for project and who needed to do it
+
+
+Action items: 
+
+- finish project
+- meet during the week to rehearse presentation
+Next meeting Monday, 12/16, 5:00 pm
