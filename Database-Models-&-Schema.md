@@ -1,5 +1,7 @@
 ## Table of Contents
 
+- [Content Model](#content-model)
+- [Game Model](#game-model)
 - [User Model](#user-model)
 - [Wallet Model](#wallet-model)
 - [Transaction Model](#transaction-model)
@@ -16,6 +18,47 @@
 - [LeaderboardEntry Model](#leaderboardentry-model)
 - [Associations Summary](#associations-summary)
 - [Notes and Next Steps](#notes-and-next-steps)
+
+---
+
+## Content Model
+
+**Table Name:** `contents`
+
+### Schema
+
+| Column          | Type      | Constraints       |
+|-----------------|-----------|-------------------|
+| `id`            | `integer` | Primary key       |
+| `story_text`    | `text`    |                   |
+| `image_url`     | `string`  |                   |
+| `created_at`    | `datetime`|                   |
+| `updated_at`    | `datetime`|                   |
+
+### Associations
+
+- `has_many :grid_cells`
+
+---
+
+## Game Model
+
+**Table Name:** `games`
+
+### Schema
+
+| Column          | Type      | Constraints       |
+|-----------------|-----------|-------------------|
+| `id`            | `integer` | Primary key       |
+| `name`          | `string`  |                   |
+| `server_id`     | `integer` | `null: false`     |
+| `created_at`    | `datetime`|                   |
+| `updated_at`    | `datetime`|                   |
+
+### Associations
+
+- `belongs_to :server`
+- `has_many :messages`
 
 ---
 
@@ -50,16 +93,6 @@
 - `has_many :leaderboard_entries, dependent: :destroy`
 - `has_many :leaderboards, through: :leaderboard_entries`
 
-### Notes
-
-- **Authentication:**
-  - User authentication is managed by Devise, ensuring secure login and session handling.
-- **Validations:**
-  - `username`: Must be present and unique.
-  - `email`: Must be present and unique.
-- **Security:**
-  - Passwords are securely hashed using bcrypt through Devise.
-
 ---
 
 ## Wallet Model
@@ -68,22 +101,17 @@
 
 ### Schema
 
-| Column      | Type       | Constraints                                       |
-|-------------|------------|---------------------------------------------------|
-| `id`        | `integer`  | Primary key                                       |
-| `user_id`   | `integer`  | `null: false`, `foreign_key: true`, `unique: true`|
-| `balance`   | `decimal`  | `precision: 10, scale: 2`, `default: 0.0`, `null: false` |
-| `created_at`| `datetime` |                                                   |
-| `updated_at`| `datetime` |                                                   |
+| Column        | Type      | Constraints                             |
+|---------------|-----------|-----------------------------------------|
+| `id`          | `integer` | Primary key                             |
+| `user_id`     | `integer` | `null: false`                           |
+| `balance`     | `decimal` | `precision: 10, scale: 2`               |
+| `created_at`  | `datetime`|                                         |
+| `updated_at`  | `datetime`|                                         |
 
 ### Associations
 
 - `belongs_to :user`
-
-### Notes
-
-- Manages the user's in-game currency (Shards).
-- Uses `decimal` for accurate currency representation.
 
 ---
 
@@ -93,29 +121,24 @@
 
 ### Schema
 
-| Column           | Type       | Constraints                                     |
-|------------------|------------|-------------------------------------------------|
-| `id`             | `integer`  | Primary key                                     |
-| `user_id`        | `integer`  | `null: false`, `foreign_key: true`              |
-| `transaction_type`| `string`  | `null: false` (e.g., 'purchase', 'earn')        |
-| `amount`         | `decimal`  | `precision: 10, scale: 2`, `null: false`        |
-| `currency`       | `string`   | `null: true` (e.g., 'USD', 'CAD')               |
-| `payment_method` | `string`   | `null: true` (e.g., 'credit_card')              |
-| `item_id`        | `integer`  | `null: true`, `foreign_key: true`               |
-| `quantity`       | `integer`  | `null: true`                                    |
-| `description`    | `text`     | `null: true`                                    |
-| `created_at`     | `datetime` |                                                 |
-| `updated_at`     | `datetime` |                                                 |
+| Column            | Type       | Constraints                             |
+|-------------------|------------|-----------------------------------------|
+| `id`              | `integer`  | Primary key                             |
+| `user_id`         | `integer`  | `null: false`                           |
+| `transaction_type`| `string`   |                                         |
+| `amount`          | `decimal`  | `precision: 10, scale: 2`               |
+| `currency`        | `string`   |                                         |
+| `payment_method`  | `string`   |                                         |
+| `item_id`         | `integer`  |                                         |
+| `quantity`        | `integer`  |                                         |
+| `description`     | `text`     |                                         |
+| `created_at`      | `datetime` |                                         |
+| `updated_at`      | `datetime` |                                         |
 
 ### Associations
 
 - `belongs_to :user`
-- `belongs_to :item, optional: true`
-
-### Notes
-
-- Records detailed transaction information.
-- Supports mock payment methods and currency conversion.
+- `belongs_to :item`, optional: true
 
 ---
 
@@ -125,29 +148,22 @@
 
 ### Schema
 
-| Column          | Type       | Constraints                                 |
-|-----------------|------------|---------------------------------------------|
-| `id`            | `integer`  | Primary key                                 |
-| `name`          | `string`   | `null: false`                               |
-| `description`   | `text`     | `null: true`                                |
-| `price`         | `decimal`  | `precision: 10, scale: 2`, `null: false`    |
-| `category`      | `string`   | `null: false` (e.g., 'weapon', 'potion')    |
-| `required_level`| `integer`  | `null: false`, `default: 1`                 |
-| `created_at`    | `datetime` |                                             |
-| `updated_at`    | `datetime` |                                             |
+| Column             | Type      | Constraints                             |
+|--------------------|-----------|-----------------------------------------|
+| `id`               | `integer` | Primary key                             |
+| `name`             | `string`  |                                         |
+| `description`      | `text`    |                                         |
+| `price`            | `decimal` | `precision: 10, scale: 2`               |
+| `category`         | `string`  |                                         |
+| `required_level`   | `integer` |                                         |
+| `created_at`       | `datetime`|                                         |
+| `updated_at`       | `datetime`|                                         |
+| `image_url`        | `string`  |                                         |
 
 ### Associations
 
 - `has_many :inventories`
-- `has_many :users, through: :inventories`
 - `has_many :transactions`
-- `has_many :treasures`
-- `has_many :item_effects`
-
-### Notes
-
-- `category` helps classify items.
-- `required_level` restricts item access based on player level.
 
 ---
 
@@ -157,14 +173,16 @@
 
 ### Schema
 
-| Column     | Type       | Constraints                        |
-|------------|------------|------------------------------------|
-| `id`       | `integer`  | Primary key                        |
-| `user_id`  | `integer`  | `null: false`, `foreign_key: true` |
-| `item_id`  | `integer`  | `null: false`, `foreign_key: true` |
-| `quantity` | `integer`  | `default: 1`, `null: false`        |
-| `created_at`| `datetime`|                                    |
-| `updated_at`| `datetime`|                                    |
+| Column           | Type       | Constraints                             |
+|------------------|------------|-----------------------------------------|
+| `id`             | `integer`  | Primary key                             |
+| `user_id`        | `integer`  | `null: false`                           |
+| `item_id`        | `integer`  | `null: false`                           |
+| `quantity`       | `integer`  |                                         |
+| `created_at`     | `datetime` |                                         |
+| `updated_at`     | `datetime` |                                         |
+| `item_name`      | `string`   |                                         |
+| `server_user_id` | `integer`  |                                         |
 
 ### Associations
 
@@ -179,21 +197,26 @@
 
 ### Schema
 
-| Column       | Type       | Constraints                        |
-|--------------|------------|------------------------------------|
-| `id`         | `integer`  | Primary key                        |
-| `name`       | `string`   | `null: false`                      |
-| `max_players`| `integer`  | `default: 10`, `null: false`       |
-| `created_by` | `integer`  | `null: false`, `foreign_key: true` |
-| `created_at` | `datetime` |                                    |
-| `updated_at` | `datetime` |                                    |
+| Column                | Type       | Constraints                             |
+|-----------------------|------------|-----------------------------------------|
+| `id`                  | `integer`  | Primary key                             |
+| `name`                | `string`   |                                         |
+| `max_players`         | `integer`  |                                         |
+| `created_by`          | `integer`  | `null: false`                           |
+| `created_at`          | `datetime` |                                         |
+| `updated_at`          | `datetime` |                                         |
+| `status`              | `string`   | Default: 'pending'                      |
+| `current_turn_server_user_id` | `integer` |                               |
+| `background_image_url`| `string`   |                                         |
+| `role`                | `string`   |                                         |
+| `turn_count`          | `integer`  |                                         |
 
 ### Associations
 
-- `belongs_to :creator, class_name: 'User', foreign_key: 'created_by'`
+- `belongs_to :user, foreign_key: 'created_by'`
 - `has_many :server_users`
-- `has_many :users, through: :server_users`
-- `has_many :grid_cells`
+- `has_many :games`
+- `has_many :leaderboards`
 - `has_many :scores`
 
 ---
@@ -204,25 +227,31 @@
 
 ### Schema
 
-| Column               | Type       | Constraints                        |
-|----------------------|------------|------------------------------------|
-| `id`                 | `integer`  | Primary key                        |
-| `user_id`            | `integer`  | `null: false`, `foreign_key: true` |
-| `server_id`          | `integer`  | `null: false`, `foreign_key: true` |
-| `current_position_x` | `integer`  | `default: 0`, `null: false`        |
-| `current_position_y` | `integer`  | `default: 0`, `null: false`        |
-| `created_at`         | `datetime` |                                    |
-| `updated_at`         | `datetime` |                                    |
+| Column                  | Type       | Constraints                             |
+|-------------------------|------------|-----------------------------------------|
+| `id`                    | `integer`  | Primary key                             |
+| `user_id`               | `integer`  | `null: false`                           |
+| `server_id`             | `integer`  | `null: false`                           |
+| `current_position_x`    | `integer`  |                                         |
+| `current_position_y`    | `integer`  |                                         |
+| `created_at`            | `datetime` |                                         |
+| `updated_at`            | `datetime` |                                         |
+| `total_ap`              | `integer`  | Default: 200                            |
+| `turn_ap`               | `integer`  | Default: 2                              |
+| `shard_balance`         | `integer`  | Default: 0                              |
+| `symbol`                | `string`   |                                         |
+| `turn_order`            | `integer`  |                                         |
+| `can_move_diagonally`   | `boolean`  |                                         |
+| `diagonal_moves_left`   | `integer`  |                                         |
+| `mirror_shield`         | `boolean`  |                                         |
+| `turns_skipped`         | `integer`  |                                         |
+| `cable_token`           | `string`   |                                         |
+| `role`                  | `integer`  | `null: false`                           |
 
 ### Associations
 
 - `belongs_to :user`
 - `belongs_to :server`
-- `has_one :score`
-
-### Notes
-
-- Tracks user positions within servers.
 
 ---
 
@@ -232,26 +261,25 @@
 
 ### Schema
 
-| Column        | Type       | Constraints                        |
-|---------------|------------|------------------------------------|
-| `id`          | `integer`  | Primary key                        |
-| `server_id`   | `integer`  | `null: false`, `foreign_key: true` |
-| `x`           | `integer`  | `null: false`                      |
-| `y`           | `integer`  | `null: false`                      |
-| `content_id`  | `integer`  | `null: true`, `foreign_key: true`  |
-| `treasure_id` | `integer`  | `null: true`, `foreign_key: true`  |
-| `created_at`  | `datetime` |                                    |
-| `updated_at`  | `datetime` |                                    |
+| Column                | Type       | Constraints                             |
+|-----------------------|------------|-----------------------------------------|
+| `id`                  | `integer`  | Primary key                             |
+| `server_id`           | `integer`  | `null: false`                           |
+| `x`                   | `integer`  |                                         |
+| `y`                   | `integer`  |                                         |
+| `content_id`          | `integer`  |                                         |
+| `treasure_id`         | `integer`  |                                         |
+| `created_at`          | `datetime` |                                         |
+| `updated_at`          | `datetime` |                                         |
+| `owner_id`            | `integer`  |                                         |
+| `obstacle`            | `boolean`  | Default: false                          |
+| `fortified`           | `integer`  |                                         |
 
 ### Associations
 
 - `belongs_to :server`
-- `belongs_to :content, optional: true`
-- `belongs_to :treasure, optional: true`
-
-### Notes
-
-- Unique per server coordinate (`server_id`, `x`, `y`).
+- `belongs_to :content`
+- `belongs_to :treasure`
 
 ---
 
@@ -261,13 +289,13 @@
 
 ### Schema
 
-| Column       | Type       | Constraints    |
-|--------------|------------|----------------|
-| `id`         | `integer`  | Primary key    |
-| `story_text` | `text`     | `null: false`  |
-| `image_url`  | `string`   | `null: true`   |
-| `created_at` | `datetime` |                |
-| `updated_at` | `datetime` |                |
+| Column        | Type       | Constraints                             |
+|---------------|------------|-----------------------------------------|
+| `id`          | `integer`  | Primary key                             |
+| `story_text`  | `text`     |                                         |
+| `image_url`   | `string`   |                                         |
+| `created_at`  | `datetime` |                                         |
+| `updated_at`  | `datetime` |                                         |
 
 ### Associations
 
@@ -281,26 +309,21 @@
 
 ### Schema
 
-| Column           | Type       | Constraints                        |
-|------------------|------------|------------------------------------|
-| `id`             | `integer`  | Primary key                        |
-| `name`           | `string`   | `null: false`                      |
-| `description`    | `text`     | `null: true`                       |
-| `points`         | `integer`  | `null: false`                      |
-| `item_id`        | `integer`  | `null: true`, `foreign_key: true`  |
-| `unlock_criteria`| `string`   | `null: true`                       |
-| `created_at`     | `datetime` |                                    |
-| `updated_at`     | `datetime` |                                    |
+| Column               | Type      | Constraints                             |
+|----------------------|-----------|-----------------------------------------|
+| `id`                 | `integer` | Primary key                             |
+| `name`               | `string`  |                                         |
+| `description`        | `text`    |                                         |
+| `points`             | `integer` |                                         |
+| `item_id`            | `integer` | `null: false`                           |
+| `unlock_criteria`    | `string`  |                                         |
+| `created_at`         | `datetime`|                                         |
+| `updated_at`         | `datetime`|                                         |
 
 ### Associations
 
-- `has_many :grid_cells`
-- `belongs_to :item, optional: true`
+- `belongs_to :item`
 - `has_many :treasure_finds`
-
-### Notes
-
-- Represents hidden treasures on the grid.
 
 ---
 
@@ -310,25 +333,21 @@
 
 ### Schema
 
-| Column        | Type       | Constraints                        |
-|---------------|------------|------------------------------------|
-| `id`          | `integer`  | Primary key                        |
-| `user_id`     | `integer`  | `null: false`, `foreign_key: true` |
-| `treasure_id` | `integer`  | `null: false`, `foreign_key: true` |
-| `server_id`   | `integer`  | `null: false`, `foreign_key: true` |
-| `found_at`    | `datetime` | `null: false`                      |
-| `created_at`  | `datetime` |                                    |
-| `updated_at`  | `datetime` |                                    |
+| Column         | Type       | Constraints                             |
+|----------------|------------|-----------------------------------------|
+| `id`           | `integer`  | Primary key                             |
+| `user_id`      | `integer`  | `null: false`                           |
+| `treasure_id`  | `integer`  | `null: false`                           |
+| `server_id`    | `integer`  | `null: false`                           |
+| `found_at`     | `datetime` |                                         |
+| `created_at`   | `datetime` |                                         |
+| `updated_at`   | `datetime` |                                         |
 
 ### Associations
 
 - `belongs_to :user`
 - `belongs_to :treasure`
 - `belongs_to :server`
-
-### Notes
-
-- Tracks when a user finds a treasure.
 
 ---
 
@@ -338,24 +357,20 @@
 
 ### Schema
 
-| Column      | Type       | Constraints                        |
-|-------------|------------|------------------------------------|
-| `id`        | `integer`  | Primary key                        |
-| `user_id`   | `integer`  | `null: false`, `foreign_key: true` |
-| `server_id` | `integer`  | `null: false`, `foreign_key: true` |
-| `points`    | `integer`  | `default: 0`, `null: false`        |
-| `level`     | `integer`  | `default: 1`, `null: false`        |
-| `created_at`| `datetime` |                                    |
-| `updated_at`| `datetime` |                                    |
+| Column           | Type      | Constraints                             |
+|------------------|-----------|-----------------------------------------|
+| `id`             | `integer` | Primary key                             |
+| `user_id`        | `integer` | `null: false`                           |
+| `server_id`      | `integer` | `null: false`                           |
+| `points`         | `integer` |                                         |
+| `level`          | `integer` |                                         |
+| `created_at`     | `datetime`|                                         |
+| `updated_at`     | `datetime`|                                         |
 
 ### Associations
 
 - `belongs_to :user`
 - `belongs_to :server`
-
-### Notes
-
-- Manages user scores and levels per server.
 
 ---
 
@@ -365,23 +380,19 @@
 
 ### Schema
 
-| Column      | Type       | Constraints                        |
-|-------------|------------|------------------------------------|
-| `id`        | `integer`  | Primary key                        |
-| `name`      | `string`   | `null: false`                      |
-| `scope`     | `string`   | `null: false` (e.g., 'global')     |
-| `server_id` | `integer`  | `null: true`, `foreign_key: true`  |
-| `created_at`| `datetime` |                                    |
-| `updated_at`| `datetime` |                                    |
+| Column          | Type       | Constraints                             |
+|-----------------|------------|-----------------------------------------|
+| `id`            | `integer`  | Primary key                             |
+| `name`          | `string`   |                                         |
+| `scope`         | `string`   |                                         |
+| `server_id`     | `integer`  | `null: false`                           |
+| `created_at`    | `datetime` |                                         |
+| `updated_at`    | `datetime` |                                         |
 
 ### Associations
 
+- `belongs_to :server`
 - `has_many :leaderboard_entries`
-- `has_many :users, through: :leaderboard_entries`
-
-### Notes
-
-- Supports both global and server-specific leaderboards.
 
 ---
 
@@ -391,15 +402,17 @@
 
 ### Schema
 
-| Column          | Type       | Constraints                        |
-|-----------------|------------|------------------------------------|
-| `id`            | `integer`  | Primary key                        |
-| `leaderboard_id`| `integer`  | `null: false`, `foreign_key: true` |
-| `user_id`       | `integer`  | `null: false`, `foreign_key: true` |
-| `points`        | `integer`  | `null: false`                      |
-| `rank`          | `integer`  | `null: false`                      |
-| `created_at`    | `datetime` |                                    |
-| `updated_at`    | `datetime` |                                    |
+| Column              | Type      | Constraints                             |
+|---------------------|-----------|-----------------------------------------|
+| `id`                | `integer` | Primary key                             |
+| `leaderboard_id`    | `integer` | `null: false`                           |
+| `user_id`           | `integer` | `null: false`                           |
+| `points`            | `integer` |                                         |
+| `rank`              | `integer` |                                         |
+| `remaining_ap`      | `integer` | Default: 0                              |
+| `cells_occupied`    | `integer` | Default: 0                              |
+| `created_at`        | `datetime`|                                         |
+| `updated_at`        | `datetime`|                                         |
 
 ### Associations
 
@@ -410,114 +423,24 @@
 
 ## Associations Summary
 
-### User
-
-- **Associations:**
-  - `has_one :wallet`
-  - `has_many :server_users`
-  - `has_many :servers, through: :server_users`
-  - `has_many :transactions`
-  - `has_many :inventories`
-  - `has_many :items, through: :inventories`
-  - `has_many :scores`
-  - `has_many :treasure_finds`
-  - `has_many :leaderboard_entries`
-  - `has_many :leaderboards, through: :leaderboard_entries`
-
-### Wallet
-
-- `belongs_to :user`
-
-### Transaction
-
-- `belongs_to :user`
-- `belongs_to :item, optional: true`
-
-### Item
-
-- `has_many :inventories`
-- `has_many :users, through: :inventories`
-- `has_many :transactions`
-- `has_many :treasures`
-- `has_many :item_effects`
-
-### Inventory
-
-- `belongs_to :user`
-- `belongs_to :item`
-
-### Server
-
-- `belongs_to :creator, class_name: 'User', foreign_key: 'created_by'`
-- `has_many :server_users`
-- `has_many :users, through: :server_users`
-- `has_many :grid_cells`
-- `has_many :scores`
-
-### ServerUser
-
-- `belongs_to :user`
-- `belongs_to :server`
-- `has_one :score`
-
-### GridCell
-
-- `belongs_to :server`
-- `belongs_to :content, optional: true`
-- `belongs_to :treasure, optional: true`
-
-### Content
-
-- `has_many :grid_cells`
-
-### Treasure
-
-- `has_many :grid_cells`
-- `belongs_to :item, optional: true`
-- `has_many :treasure_finds`
-
-### TreasureFind
-
-- `belongs_to :user`
-- `belongs_to :treasure`
-- `belongs_to :server`
-
-### Score
-
-- `belongs_to :user`
-- `belongs_to :server`
-
-### Leaderboard
-
-- `has_many :leaderboard_entries`
-- `has_many :users, through: :leaderboard_entries`
-
-### LeaderboardEntry
-
-- `belongs_to :leaderboard`
-- `belongs_to :user`
+- `User`: has one wallet, has many server_users, has many transactions, has many inventories, has many scores, has many treasure_finds, has many leaderboard_entries, has many leaderboards through leaderboard_entries.
+- `Server`: has many server_users, has many games, has many leaderboards, has many scores.
+- `ServerUser`: belongs to user and server.
+- `GridCell`: belongs to server, content, and treasure.
+- `Content`: has many grid_cells.
+- `Treasure`: belongs to item, has many treasure_finds.
+- `TreasureFind`: belongs to user, treasure, and server.
+- `Item`: has many inventories, has many transactions.
+- `Inventory`: belongs to user and item.
+- `Transaction`: belongs to user and item (optional).
+- `Leaderboard`: belongs to server, has many leaderboard_entries.
+- `LeaderboardEntry`: belongs to leaderboard and user.
 
 ---
 
-## Notes
+## Notes and Next Steps
 
-- **Treasures and Grid Cells:**
-  - Treasures can be hidden on grid cells and unlocked based on criteria.
-  - Upon discovery, a `TreasureFind` is recorded, and rewards are given.
-
-- **Player Scores and Leaderboards:**
-  - Scores are tracked per server in the `scores` table.
-  - Leaderboards aggregate scores for competition.
-
-- **Transactions and Purchases:**
-  - All transactions are logged with detailed information.
-  - Supports mock payments and currency conversion.
-
-- **Item Effects and Categories:**
-  - Items are organized by category.
-  - Level requirements control item accessibility.
-
-- **Security and Authentication:**
-  - User authentication is handled by Devise or OmniAuth.
-  - The schema is designed for compatibility with these gems.
-
+- Review associations to ensure consistency across models.
+- Implement necessary validations where applicable.
+- Add any needed callbacks, scopes, or custom methods for business logic.
+- Continue refining database queries and optimizing performance.
