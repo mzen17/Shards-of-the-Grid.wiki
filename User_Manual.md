@@ -42,4 +42,4 @@ Better yet, all your purchases are tracked so you can be sure you bought them!
 A one of time place! Make purchases of any item you need to boost your way up! All for a few shards. 
 
 ## Summary
-Well, you've learned everything you need about the user interface. The only thing left for you is to win the game. But ah, if you need help with the game, we also have a [dedicated game guide](Game-Manual). Take a look!
+Well, you've learned everything you need about the user interface. The only thing left for you is to win the game. But ah, if you need help with the game, we also have a [dedicated game guide](Game-Guide). Take a look!
