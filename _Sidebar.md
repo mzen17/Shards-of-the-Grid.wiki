@@ -1,5 +1,5 @@
 [![image](https://github.com/user-attachments/assets/2dc6ce39-4bd3-4755-b792-796b92eae372)](Home)
-- [Game](https://shards-of-the-grid-team-09-ad424e75e121.herokuapp.com/)
+- [Game Link](https://shards-of-the-grid-team-09-ad424e75e121.herokuapp.com/)
 - User Documentation
      - [Application Guide](User_Manual)
      - [Game Guide](https://github.com/uiowahjmjohnsonselt2024/projectdirectory-selt_2024_team_009/wiki/Game-Guide)
