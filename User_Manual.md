@@ -1,4 +1,17 @@
 ## Login in/Account Creation
+Welcome!
+
+Let's get started by creating an account.
+![image](https://github.com/user-attachments/assets/5e1569c8-2a57-451c-a0bc-e3fee4f726ac)
+
+Fairly simple form, isn't it? It's great for inviting your friends to play.
+
+Well, what if you're friends already play/you want to return? Don't worry, we allow for logins! These accounts are persistent and stored in a database.
+
+![image](https://github.com/user-attachments/assets/47e7c0be-9e4e-4f8f-a140-6a9f120521cc)
+If you forgot your password, don't worry! We got you!
+![image](https://github.com/user-attachments/assets/89eda0e4-70b6-4296-b206-d1cf46716424)
+
 
 ## Profile Page
 ![image](https://github.com/user-attachments/assets/3ffd04ec-42b5-40b5-8362-e43eda032739)
