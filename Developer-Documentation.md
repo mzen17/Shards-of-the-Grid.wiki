@@ -11,6 +11,15 @@ Dev: @mmreddy743
 
 Dev: @mzen17
 
+## Tech Stack
+- Ruby & Rails
+- A bit of JS on frontend
+- PostgreSQL (Production)/SQLite (Dev)
+- Heroku for deployment
+- Github for project management & CI/CD
+
+Our stack is minimal to optimize smooth operations and decrease onboarding time.
+
 ## How to contribute
 Please read [getting started](Getting-Started).
 
