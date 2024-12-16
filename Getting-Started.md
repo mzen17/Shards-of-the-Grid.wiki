@@ -17,6 +17,7 @@ Then, run `bundle exec rake db:migrate` to set up the database, followed by `bun
 
 After running the app try to run the tests.
 `bundle exec cucumber`
+`bundle exec rspec spec`
 
 Ensure the app passes the tests before developing.
 
@@ -33,3 +34,6 @@ https://github.com/rails/rails/issues/22965
 
 ### Purchase/Transaction Error regarding null constraints
 Recreate the database (rails db:drop + db:migrate) or manually delete the constraint (for Postgres, MySQL, MSSQL, etc)
+
+### CSP Policies breaking JavaScript
+Add underline-src to config file (contact team if you do this) or use importmaps to manually import the tags
