@@ -15,8 +15,6 @@ Shards of the Grid also provides flexibility for future expansion, with features
 
 For more information, visit the website or [our guide](User-Manual)
 
-## Tech Stack
-
 ## [Dev Meetings](MeetingMinutes)
 | Monday       | Tuesday | Wednesday     | Thursday | Friday       |
 |--------------|---------|---------------|----------|--------------|
