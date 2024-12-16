@@ -28,6 +28,6 @@ Now that we are at the end of our project, we are able to look back at the work 
 
 ## Deliverables and Progress
 - [Website](https://shards-of-the-grid-team-09-ad424e75e121.herokuapp.com/)
-- [User Manual](User_Manual)
+- [User Manual](User-Manual)
 - [Game Manual](Game-Guide)
 - [Testing & Coverage Reports](https://github.com/uiowahjmjohnsonselt2024/projectdirectory-selt_2024_team_009/tree/repository-maintainence/coverage)
